@@ -4,10 +4,22 @@ This is a project for playing with robotic dogs. Eventually it might turn into a
 
 This page is a discussion of tools and ideas
 
+## Current goals
+* Straight line motion with different gaits
+* Building some sort of model of the surroundings
+* Navigating through the environment to reach some target point
+
 ## Hardware
 The old Pidog is on order. The new one costs $175 as opposed to 215 Shekels for the old one!!
 The content is less important. The main thing is the frame and servos, since I don't currently have any manufacturing capability.
 
+## Electronics
+This is going to be a RPi 4 with whatever hats are provided in the kit and anything else needed
+
+## Code
+* I really want to get out of the Java honey trap, and develop in C++, especially when we're using reduced hardware (Rpi).
+* Some of the libraries will support Python too (DART), so some work can be done in that.
+* Model: I used protobuf for the soccer simulator that is in progress. But then I used MQTT for the message queues. That is a little like re-inventing ROS. We also need to consider the MAVLINK world, which has its own extremely good models. I don't want to use Ardupilot on the Pi, I don't think it's appropriate, but that's a consideration.
 
 ## Libraries and tools:
 * [Gazebo](https://gazebosim.org/docs/latest/getstarted/)  - Simulator visualization could use for soccer simulator as well)
