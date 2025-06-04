@@ -10,7 +10,7 @@ This page is a discussion of tools and ideas
 * Navigating through the environment to reach some target point
 
 ## Hardware
-The old Pidog is on order. The new one costs $175 as opposed to 215 Shekels for the old one!!
+The old FreeNove Pidog is on order. The new one costs $175 as opposed to 215 Shekels for the old one!!
 The content is less important. The main thing is the frame and servos, since I don't currently have any manufacturing capability.
 
 ## Electronics
