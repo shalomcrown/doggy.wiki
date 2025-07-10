@@ -1,4 +1,4 @@
 
 
 
-`sudo apt install qtcreator cmake build-essentials`
+`sudo apt install qtcreator cmake build-essential`
