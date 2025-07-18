@@ -38,7 +38,7 @@ This is going to be a RPi 4 with whatever hats are provided in the kit and anyth
 
 | Library| Thoughts |
 | -------- | ------ |
-| dlib | Looks realky nice, lots of algorithms, geometric ones too, live, need to compile for machine (use Cmake)  |
+| dlib | Looks realky nice, lots of algorithms, geometric ones too, live, need to compile for machine (use Cmake) also available as package (libdlib-dev)  |
 | Blaze | Basics only, has addons for other things, but has less things. Little progress since 2020 |
 | Eigen | Basics only, little progress since 2021 | 
 | Armadillo |  |
