@@ -26,3 +26,24 @@ This is going to be a RPi 4 with whatever hats are provided in the kit and anyth
 * [DART](https://dartsim.github.io/) - Robotics library
 
 
+***
+
+
+# Status 2025-07-18
+* Dog is built, with RPi 4.
+* C++ project started (this project)
+* Code to work with servos, doesn't do much yet
+* Need to get IMU to work, then we can do auto-calibration
+* But before that, select a C++ matrix library.
+
+| Library| Thoughts |
+| -------- | ------ |
+| dlib | Looks realky nice, lots of algorithms, geometric ones too, live, need to compile for machine (use Cmake)  |
+| Blaze | Basics only, has addons for other things, but has less things. Little progress since 2020 |
+| Eigen | Basics only, little progress since 2021 | 
+| Armadillo |  |
+| xtensor |  | 
+| Boost.ublas | Using Boost alway has its advantages, probably available as package, the data structures tend to be incompatible between different boost libraries (from experience) | 
+
+Going to try dlib.
+
