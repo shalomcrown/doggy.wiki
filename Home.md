@@ -46,4 +46,5 @@ This is going to be a RPi 4 with whatever hats are provided in the kit and anyth
 | Boost.ublas | Using Boost alway has its advantages, probably available as package, the data structures tend to be incompatible between different boost libraries (from experience) | 
 
 Going to try dlib.
+Installing the DEB package, I see it pulls in eigen, openCV (core) and others, which it probably uses for those functions.
 
